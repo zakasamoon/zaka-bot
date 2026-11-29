@@ -1871,11 +1871,12 @@
    "entry": 720.0,
    "sl": 724.0,
    "risk": 4.0,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1795958100,
+   "var": "",
+   "amt": null
   }
  }
 }
