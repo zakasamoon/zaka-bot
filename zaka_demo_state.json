@@ -1917,11 +1917,12 @@
    "entry": 766.97,
    "sl": 752.0,
    "risk": 14.970000000000027,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1796026800,
+   "var": "",
+   "amt": null
   }
  }
 }
