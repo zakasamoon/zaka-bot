@@ -2283,11 +2283,12 @@
    "entry": 811.06,
    "sl": 864.0,
    "risk": 52.940000000000055,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": "R"
+   "net": -1.0,
+   "ct": 1796506500,
+   "var": "R",
+   "amt": null
   }
  }
 }
