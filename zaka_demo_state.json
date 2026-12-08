@@ -2420,11 +2420,27 @@
    "entry": 806.03,
    "sl": 810.31,
    "risk": 4.279999999999973,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1796646900,
+   "var": "",
+   "amt": null
+  },
+  "ZECUSDT|1796648400|4": {
+   "key": "ZECUSDT|1796648400|4",
+   "sym": "ZECUSDT",
+   "dir": -1,
+   "n": 4,
+   "t": 1796648400,
+   "entry": 788.33,
+   "sl": 809.08,
+   "risk": 20.75,
    "res": "open",
    "hits": 0,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "C"
   }
  }
 }
