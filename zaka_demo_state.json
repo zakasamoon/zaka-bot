@@ -3115,11 +3115,12 @@
    "entry": 611.12,
    "sl": 617.71,
    "risk": 6.590000000000032,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1797446700,
+   "var": "",
+   "amt": null
   }
  }
 }
