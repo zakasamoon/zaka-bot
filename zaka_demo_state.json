@@ -3405,10 +3405,11 @@
    "sl": 654.11,
    "risk": 5.779999999999973,
    "res": "open",
-   "hits": 0,
+   "hits": 1,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   }
  }
 }

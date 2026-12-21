@@ -4863,7 +4863,7 @@
    "sl": 654.11,
    "risk": 5.779999999999973,
    "res": "open",
-   "hits": 0,
+   "hits": 1,
    "net": null,
    "ct": null,
    "var": "",
@@ -4881,6 +4881,6 @@
   "volspike"
  ],
  "timeframe": "5m",
- "lastPoll": 1797846146.2429903,
+ "lastPoll": 1797881211.0081549,
  "errors": {}
 }
