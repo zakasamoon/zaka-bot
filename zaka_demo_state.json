@@ -3405,11 +3405,41 @@
    "sl": 654.11,
    "risk": 5.779999999999973,
    "res": "open",
-   "hits": 1,
+   "hits": 2,
    "net": null,
    "ct": null,
    "var": "",
    "amt": null
+  },
+  "ZECUSDT|1797901200|4": {
+   "key": "ZECUSDT|1797901200|4",
+   "sym": "ZECUSDT",
+   "dir": -1,
+   "n": 4,
+   "t": 1797901200,
+   "entry": 606.83,
+   "sl": 610.0,
+   "risk": 3.169999999999959,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1797902400,
+   "var": ""
+  },
+  "ZECUSDT|1797903300|4": {
+   "key": "ZECUSDT|1797903300|4",
+   "sym": "ZECUSDT",
+   "dir": -1,
+   "n": 4,
+   "t": 1797903300,
+   "entry": 606.68,
+   "sl": 610.48,
+   "risk": 3.800000000000068,
+   "res": "open",
+   "hits": 0,
+   "net": null,
+   "ct": null,
+   "var": ""
   }
  }
 }
