@@ -3573,10 +3573,11 @@
    "sl": 707.68,
    "risk": 2.810000000000059,
    "res": "open",
-   "hits": 6,
+   "hits": 7,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   }
  }
 }
