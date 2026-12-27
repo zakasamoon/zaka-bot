@@ -3831,11 +3831,12 @@
    "entry": 811.97,
    "sl": 807.3,
    "risk": 4.670000000000073,
-   "res": "open",
+   "res": "partial",
    "hits": 1,
-   "net": null,
-   "ct": null,
-   "var": "C"
+   "net": 1.6,
+   "ct": 1798404000,
+   "var": "C",
+   "amt": null
   }
  }
 }
