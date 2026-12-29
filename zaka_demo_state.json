@@ -3528,10 +3528,11 @@
    "sl": 602.38,
    "risk": 57.620000000000005,
    "res": "open",
-   "hits": 0,
+   "hits": 1,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "ZECUSDT|1798072500|8": {
    "key": "ZECUSDT|1798072500|8",
@@ -3572,10 +3573,10 @@
    "entry": 710.49,
    "sl": 707.68,
    "risk": 2.810000000000059,
-   "res": "open",
-   "hits": 8,
-   "net": null,
-   "ct": null,
+   "res": "win",
+   "hits": 9,
+   "net": 15.475,
+   "ct": 1798560900,
    "var": "",
    "amt": null
   },
@@ -3938,11 +3939,12 @@
    "entry": 792.73,
    "sl": 787.9,
    "risk": 4.830000000000041,
-   "res": "open",
+   "res": "win",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": 8.130434782608623,
+   "ct": 1798554600,
+   "var": "",
+   "amt": null
   },
   "ZECUSDT|1798515600|3": {
    "key": "ZECUSDT|1798515600|3",
@@ -3983,8 +3985,24 @@
    "entry": 821.64,
    "sl": 826.01,
    "risk": 4.3700000000000045,
-   "res": "open",
+   "res": "partial",
    "hits": 1,
+   "net": 1.6,
+   "ct": 1798548300,
+   "var": "",
+   "amt": null
+  },
+  "ZECUSDT|1798554600|3": {
+   "key": "ZECUSDT|1798554600|3",
+   "sym": "ZECUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1798554600,
+   "entry": 842.5,
+   "sl": 823.63,
+   "risk": 18.870000000000005,
+   "res": "open",
+   "hits": 0,
    "net": null,
    "ct": null,
    "var": ""
