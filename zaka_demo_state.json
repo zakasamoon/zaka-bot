@@ -4079,11 +4079,12 @@
    "entry": 1007.57,
    "sl": 1004.54,
    "risk": 3.0300000000000864,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1798838100,
+   "var": "",
+   "amt": null
   }
  }
 }
