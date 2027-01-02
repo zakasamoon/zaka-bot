@@ -4001,10 +4001,10 @@
    "entry": 842.5,
    "sl": 823.63,
    "risk": 18.870000000000005,
-   "res": "open",
+   "res": "partial",
    "hits": 4,
-   "net": null,
-   "ct": null,
+   "net": 5.05,
+   "ct": 1798863000,
    "var": "",
    "amt": null
   },
@@ -4017,10 +4017,10 @@
    "entry": 907.04,
    "sl": 883.25,
    "risk": 23.789999999999964,
-   "res": "open",
+   "res": "partial",
    "hits": 2,
-   "net": null,
-   "ct": null,
+   "net": 2.05,
+   "ct": 1798863000,
    "var": "",
    "amt": null
   },
@@ -4111,10 +4111,11 @@
    "sl": 993.66,
    "risk": 10.659999999999968,
    "res": "open",
-   "hits": 0,
+   "hits": 3,
    "net": null,
    "ct": null,
-   "var": "W"
+   "var": "W",
+   "amt": null
   }
  }
 }
